@@ -1,0 +1,8 @@
+1502 frames at 30.62 fps, 3 unique visitors
+{"idle_alternate_mirror": true, "reembed_interval_s": 1, "detection_frame_skip": 3, "fps": 30.62, "cpu_s": 48.7, "peak_mb": 240, "events": 8, "visitors": 3, "output_ok": true, "speedup": 4.42, "matched": "3/6", "same_visitors": true}
+1502 frames at 37.68 fps, 3 unique visitors
+{"idle_alternate_mirror": true, "reembed_interval_s": 1, "detection_frame_skip": 4, "fps": 37.68, "cpu_s": 39.5, "peak_mb": 240, "events": 8, "visitors": 3, "output_ok": true, "speedup": 5.45, "matched": "2/6", "same_visitors": true}
+1502 frames at 47.39 fps, 3 unique visitors
+{"idle_alternate_mirror": true, "reembed_interval_s": 1, "detection_frame_skip": 5, "fps": 47.39, "cpu_s": 31.6, "peak_mb": 240, "events": 8, "visitors": 3, "output_ok": true, "speedup": 6.85, "matched": "3/6", "same_visitors": true}
+
+written to /tmp/sweep2.csv
