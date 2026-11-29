@@ -172,7 +172,7 @@ Tests: `pytest -q`.
 
 ## Submission details
 
-**Machine used for the numbers in RESULTS.md:** Intel Xeon @ 2.10 GHz (1 logical core), 4 GB RAM, no GPU. *(Replace with your laptop's CPU, GPU and RAM if you re-run there.)*
+**Machine used for the numbers in RESULTS.md:** CPU: AMD Ryzen AI 5 330 w/ Radeon 820M, 4 cores / 8 threads, 2.00 GHz base RAM: 16 GB (15 GB usable) GPU: none used (integrated Radeon 820M present, not used; CPU-only inference) OS: Windows Power mode: Best performance, plugged in
 
 **Assumptions:** footage is similar to the provided clips (fixed camera, faces 30-170 px in a 2.7K frame); `detection_frame_skip` stays at 2 because this IoU tracker fragments visits at 3 or more; idle mode accepts a first sighting up to 2 detection cycles late; model weights are the originals, unchanged, kept in `models/`.
 
