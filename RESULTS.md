@@ -1,7 +1,7 @@
 # Results
 
-Machine for these numbers: Intel Xeon @ 2.10 GHz, **1 logical core**, 4 GB RAM, no GPU (a constrained cloud sandbox).
-Replace with your own laptop's numbers before submitting: the commands are below. Raw scorecards are in `results/`.
+Machine for these numbers: 
+CPU: AMD Ryzen AI 5 330 w/ Radeon 820M, 4 cores / 8 threads, 2.00 GHz base RAM: 16 GB (15 GB usable) GPU: none used (integrated Radeon 820M present, not used; CPU-only inference) OS: Windows Power mode: Best performance, plugged in. Raw scorecards are in `results/`.
 
 Each row: unmodified repo vs final version at the submitted `config.json`, same video, same machine.
 "Events matched" is `eval.py --baseline` (type, order and time within 0.25 s).
